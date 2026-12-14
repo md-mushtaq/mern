@@ -19,7 +19,7 @@ export default function Update() {
     const handleSearchBook = async (e) => {
         try {
             e.preventDefault()
-            const myResult = await axios.get("http://localhost:3005/search/" + searchIsbn)
+            const myResult = await axios.get("https://mern-server-up9t.onrender.com/" + searchIsbn)
             if (myResult.data === false) {
                 setIsbn("")
                 setTitle("")
