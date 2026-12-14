@@ -28,7 +28,7 @@ export default function Insert() {
                 digital
             }
             // console.log(newBook)
-            const myResult = await axios.post("http://localhost:3005/add", newBook)
+            const myResult = await axios.post("https://mern-server-up9t.onrender.com/add", newBook)
             setServerMsg(myResult.data)
         }catch(err){
             console.log(err)
