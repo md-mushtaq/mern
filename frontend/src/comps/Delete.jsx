@@ -10,7 +10,7 @@ export default function Delete() {
     const handleDelBook = async (e) => {
         try{
             e.preventDefault()
-            const myResult = await axios.delete("http://localhost:3005/del/" + isbn)
+            const myResult = await axios.delete("https://mern-server-up9t.onrender.com/del/" + isbn)
             setServerMsg(myResult.data)
         }catch(err){
             console.log(err)
