@@ -9,7 +9,8 @@ export default function Display() {
 
     const getBooks = async () => {
         try {
-            const myResut = await axios.get("http://localhost:3005/")
+            //const myResut = await axios.get("http://localhost:3005/")
+            const myResut = await axios.get("https://mern-server-up9t.onrender.com/")
             setBooks(myResut.data)
         } catch (err) {
             console.log(err)
